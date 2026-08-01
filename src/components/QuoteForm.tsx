@@ -63,7 +63,7 @@ export function QuoteForm({ variant = "light" }: QuoteFormProps) {
           className={fieldClass + " appearance-none"}
           style={isHero ? ({ colorScheme: "dark" } as React.CSSProperties) : undefined}
         >
-          <option value="" disabled={isHero} style={isHero ? { color: "#0b2241", background: "#ffffff" } : undefined}>
+          <option value="" disabled={isHero} style={isHero ? { color: "#111111", background: "#ffffff" } : undefined}>
             Service required
           </option>
           {[
@@ -81,7 +81,7 @@ export function QuoteForm({ variant = "light" }: QuoteFormProps) {
             "Commercial Vehicle Towing",
             "Other",
           ].map((s) => (
-            <option key={s} style={isHero ? { color: "#0b2241", background: "#ffffff" } : undefined}>
+            <option key={s} style={isHero ? { color: "#111111", background: "#ffffff" } : undefined}>
               {s}
             </option>
           ))}
