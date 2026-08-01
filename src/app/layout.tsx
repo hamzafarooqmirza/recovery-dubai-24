@@ -22,6 +22,20 @@ export const metadata: Metadata = {
   },
   description:
     "Recovery Dubai 24 provides fast, reliable 24/7 vehicle breakdown recovery, roadside assistance, accident recovery and towing services across Dubai, UAE.",
+  icons: {
+    icon: "/favicon.webp",
+    apple: "/favicon.webp",
+  },
+  openGraph: {
+    title: "Recovery Dubai 24 | 24/7 Car Recovery & Towing Services Dubai",
+    description:
+      "Recovery Dubai 24 provides fast, reliable 24/7 vehicle breakdown recovery, roadside assistance, accident recovery and towing services across Dubai, UAE.",
+    images: [{ url: "/og-image.webp", width: 1200, height: 630 }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: ["/og-image.webp"],
+  },
 };
 
 export default function RootLayout({
