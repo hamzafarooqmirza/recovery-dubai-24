@@ -132,7 +132,7 @@ export default function AboutPage() {
             </div>
             <div className="fade-up">
               <Image
-                src="/images/service-transport.jpg"
+                src="/images/vehicle-towing-service.webp"
                 alt="Recovery Dubai 24 vehicle transporter on the road"
                 width={1735}
                 height={1080}
@@ -195,7 +195,7 @@ export default function AboutPage() {
             </div>
             <div className="fade-up">
               <Image
-                src="/images/gallery-2.jpg"
+                src="/images/car-and-towing-van.webp"
                 alt="Recovery Dubai 24 technician attending a vehicle"
                 width={2000}
                 height={1333}

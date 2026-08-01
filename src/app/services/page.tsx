@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 const services = [
   {
     icon: "fa-solid fa-truck-pickup",
-    img: "/images/service-breakdown.jpg",
+    img: "/images/emergency-car-recovery.webp",
     alt: "24/7 Emergency Car Recovery Dubai",
     title: "24/7 Emergency Car Recovery",
     desc: "Round-the-clock emergency recovery — day or night, we’re on the way within minutes of your call.",
@@ -24,7 +24,7 @@ const services = [
   },
   {
     icon: "fa-solid fa-truck-ramp-box",
-    img: "/images/service-transport.jpg",
+    img: "/images/vehicle-towing-service.webp",
     alt: "Vehicle Towing Service Dubai",
     title: "Vehicle Towing Service",
     desc: "Safe, reliable towing for cars, vans and light vehicles wherever you’ve stopped in Dubai.",
@@ -36,7 +36,7 @@ const services = [
   },
   {
     icon: "fa-solid fa-triangle-exclamation",
-    img: "/images/service-roadside.jpg",
+    img: "/images/breakdown-recovery.webp",
     alt: "Breakdown Recovery Dubai",
     title: "Breakdown Recovery",
     desc: "Engine trouble, flat battery or a car that just won’t start — we’ll get you and your vehicle home safely.",
@@ -48,7 +48,7 @@ const services = [
   },
   {
     icon: "fa-solid fa-car-burst",
-    img: "/images/service-accident.jpg",
+    img: "/images/accident-recovery.webp",
     alt: "Accident Recovery Dubai",
     title: "Accident Recovery",
     desc: "Sensitive, professional recovery after a collision, coordinated with insurers when needed.",
@@ -60,7 +60,7 @@ const services = [
   },
   {
     icon: "fa-solid fa-layer-group",
-    img: "/images/service-transport.jpg",
+    img: "/images/flatbed-towing.webp",
     alt: "Flatbed Towing Service Dubai",
     title: "Flatbed Towing Service",
     desc: "Zero-contact, wheels-off-the-ground transport for vehicles that need the gentlest ride.",
@@ -72,7 +72,7 @@ const services = [
   },
   {
     icon: "fa-solid fa-star",
-    img: "/images/service-jumpstart.jpg",
+    img: "/images/luxury-sports-car-transport.webp",
     alt: "Luxury Sports Car Transport Dubai",
     title: "Luxury & Sports Car Transport",
     desc: "Enclosed-care handling and flatbed transport built around high-value performance cars.",
@@ -84,7 +84,7 @@ const services = [
   },
   {
     icon: "fa-solid fa-truck-monster",
-    img: "/images/service-winch.jpg",
+    img: "/images/suv-4x4-recovery.webp",
     alt: "SUV 4x4 Recovery Dubai",
     title: "SUV & 4x4 Recovery",
     desc: "Heavier-duty recovery equipment sized correctly for SUVs, pickups and 4x4s.",
@@ -96,7 +96,7 @@ const services = [
   },
   {
     icon: "fa-solid fa-warehouse",
-    img: "/images/service-roadside.jpg",
+    img: "/images/recovery-to-garage.webp",
     alt: "Recovery to Garage Workshop Dubai",
     title: "Recovery to Garage / Workshop",
     desc: "We’ll take your vehicle straight to your trusted garage or workshop for repair.",
@@ -108,7 +108,7 @@ const services = [
   },
   {
     icon: "fa-solid fa-wrench",
-    img: "/images/service-breakdown.jpg",
+    img: "/images/recovery-to-mechanic.webp",
     alt: "Recovery to Mechanic Dubai",
     title: "Recovery to Mechanic",
     desc: "Fast recovery to an independent mechanic of your choice, anywhere in Dubai.",
@@ -120,7 +120,7 @@ const services = [
   },
   {
     icon: "fa-solid fa-building",
-    img: "/images/service-transport.jpg",
+    img: "/images/recovery-to-dealership.webp",
     alt: "Recovery to Dealership Dubai",
     title: "Recovery to Dealership",
     desc: "Vehicle recovery straight to your dealership for warranty work, service, or diagnostics.",
@@ -132,7 +132,7 @@ const services = [
   },
   {
     icon: "fa-solid fa-gem",
-    img: "/images/service-jumpstart.jpg",
+    img: "/images/luxury-exotic-car-towing.webp",
     alt: "Luxury Exotic Car Towing Dubai",
     title: "Luxury & Exotic Car Towing",
     desc: "Specialist towing for rare and exotic vehicles that demand extra precision.",
@@ -144,7 +144,7 @@ const services = [
   },
   {
     icon: "fa-solid fa-sun",
-    img: "/images/service-winch.jpg",
+    img: "/images/desert-offroad-recovery.webp",
     alt: "Desert Off-Road Recovery Dubai",
     title: "Desert & Off-Road Recovery",
     desc: "Winch-equipped recovery for vehicles stuck in sand, mud or rough, unpaved terrain.",
@@ -156,7 +156,7 @@ const services = [
   },
   {
     icon: "fa-solid fa-truck",
-    img: "/images/service-breakdown.jpg",
+    img: "/images/heavy-duty-truck-towing.webp",
     alt: "Heavy Duty Truck Towing Dubai",
     title: "Heavy-Duty & Truck Towing",
     desc: "Rated equipment and experienced crews for trucks, lorries and heavy vehicles.",
@@ -168,7 +168,7 @@ const services = [
   },
   {
     icon: "fa-solid fa-van-shuttle",
-    img: "/images/service-transport.jpg",
+    img: "/images/commercial-vehicle-towing.webp",
     alt: "Commercial Vehicle Towing Dubai",
     title: "Commercial Vehicle Towing",
     desc: "Reliable towing for vans, fleet vehicles and business-critical transport.",

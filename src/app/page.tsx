@@ -2,23 +2,22 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
-import { QuoteForm } from "@/components/QuoteForm";
 import { ReviewsSlider } from "@/components/ReviewsSlider";
 
 export const metadata: Metadata = {
   openGraph: {
     images: [
       {
-        url: "/images/og-recovery-dubai-24.png",
-        width: 902,
-        height: 472,
+        url: "/og-image.webp",
+        width: 1200,
+        height: 630,
         alt: "Recovery Dubai 24 | 24/7 Emergency Recovery Services Dubai",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/images/og-recovery-dubai-24.png"],
+    images: ["/og-image.webp"],
   },
 };
 
@@ -44,40 +43,88 @@ const featureIcons = [
 
 const services = [
   {
-    img: "/images/service-breakdown.jpg",
+    img: "/images/emergency-car-recovery.webp",
     alt: "24/7 Emergency Car Recovery Dubai",
     title: "24/7 Emergency Car Recovery",
     desc: "Round-the-clock emergency recovery — day or night, we’re on the way within minutes of your call across Dubai.",
   },
   {
-    img: "/images/service-transport.jpg",
+    img: "/images/vehicle-towing-service.webp",
     alt: "Vehicle Towing Service Dubai",
     title: "Vehicle Towing Service",
     desc: "Safe, reliable towing for cars, vans and light vehicles wherever you’ve stopped in Dubai.",
   },
   {
-    img: "/images/service-accident.jpg",
+    img: "/images/breakdown-recovery.webp",
+    alt: "Breakdown Recovery Dubai",
+    title: "Breakdown Recovery",
+    desc: "Engine trouble, flat battery or a car that won’t start — we’ll get you and your vehicle home safely.",
+  },
+  {
+    img: "/images/accident-recovery.webp",
     alt: "Accident Recovery Dubai",
     title: "Accident Recovery",
     desc: "Sensitive, professional recovery after a collision, coordinated with insurers when needed.",
   },
   {
-    img: "/images/service-winch.jpg",
-    alt: "Desert Off-Road Recovery Dubai",
-    title: "Desert & Off-Road Recovery",
-    desc: "Winch-equipped recovery for vehicles stuck in sand, mud or rough terrain around Dubai.",
-  },
-  {
-    img: "/images/service-roadside.jpg",
+    img: "/images/flatbed-towing.webp",
     alt: "Flatbed Towing Service Dubai",
     title: "Flatbed Towing Service",
     desc: "Zero-contact, wheels-off-the-ground transport for vehicles that need the safest, gentlest ride.",
   },
   {
-    img: "/images/service-jumpstart.jpg",
+    img: "/images/luxury-sports-car-transport.webp",
     alt: "Luxury Sports Car Transport Dubai",
     title: "Luxury & Sports Car Transport",
     desc: "Specialist flatbed handling and care for high-value performance and luxury vehicles in Dubai.",
+  },
+  {
+    img: "/images/suv-4x4-recovery.webp",
+    alt: "SUV 4x4 Recovery Dubai",
+    title: "SUV & 4x4 Recovery",
+    desc: "Heavier-duty recovery equipment sized correctly for SUVs, pickups and 4x4s across Dubai.",
+  },
+  {
+    img: "/images/recovery-to-garage.webp",
+    alt: "Recovery to Garage Workshop Dubai",
+    title: "Recovery to Garage / Workshop",
+    desc: "We’ll take your vehicle straight to your trusted garage or workshop anywhere in Dubai.",
+  },
+  {
+    img: "/images/recovery-to-mechanic.webp",
+    alt: "Recovery to Mechanic Dubai",
+    title: "Recovery to Mechanic",
+    desc: "Fast recovery to an independent mechanic of your choice, anywhere in Dubai.",
+  },
+  {
+    img: "/images/recovery-to-dealership.webp",
+    alt: "Recovery to Dealership Dubai",
+    title: "Recovery to Dealership",
+    desc: "Vehicle recovery straight to your dealership for warranty work, service, or diagnostics.",
+  },
+  {
+    img: "/images/luxury-exotic-car-towing.webp",
+    alt: "Luxury Exotic Car Towing Dubai",
+    title: "Luxury & Exotic Car Towing",
+    desc: "Specialist towing for rare and exotic vehicles that demand extra precision and care.",
+  },
+  {
+    img: "/images/desert-offroad-recovery.webp",
+    alt: "Desert Off-Road Recovery Dubai",
+    title: "Desert & Off-Road Recovery",
+    desc: "Winch-equipped recovery for vehicles stuck in sand, mud or rough terrain around Dubai.",
+  },
+  {
+    img: "/images/heavy-duty-truck-towing.webp",
+    alt: "Heavy Duty Truck Towing Dubai",
+    title: "Heavy-Duty & Truck Towing",
+    desc: "Rated equipment and experienced crews for trucks, lorries and heavy vehicles in Dubai.",
+  },
+  {
+    img: "/images/commercial-vehicle-towing.webp",
+    alt: "Commercial Vehicle Towing Dubai",
+    title: "Commercial Vehicle Towing",
+    desc: "Reliable towing for vans, fleet vehicles and business-critical transport across Dubai.",
   },
 ];
 
@@ -164,7 +211,17 @@ export default function Home() {
                 </div>
               </div>
             </div>
-            <QuoteForm variant="hero" />
+            <div className="fade-up hidden lg:block">
+              <Image
+                src="/images/hero.webp"
+                alt="Recovery Dubai 24 tow truck on Dubai road"
+                width={900}
+                height={700}
+                priority
+                className="w-full rounded-3xl object-cover shadow-2xl"
+                style={{ maxHeight: "520px" }}
+              />
+            </div>
           </div>
         </section>
 
@@ -200,7 +257,7 @@ export default function Home() {
           <div className="container-site grid items-center gap-12 lg:grid-cols-2">
             <div className="fade-up order-2 lg:order-1">
               <Image
-                src="/images/about-tow.jpg"
+                src="/images/car-and-towing-van.webp"
                 alt="Recovery Dubai 24 tow truck loading a vehicle"
                 width={1615}
                 height={1080}
@@ -301,7 +358,7 @@ export default function Home() {
             </div>
             <div className="fade-up mt-10 text-center">
               <a href="/services" className="inline-block rounded-full border-2 border-red px-8 py-4 font-bold text-red transition hover:bg-red hover:text-white">
-                View All Services <i className="fa-solid fa-arrow-right ml-2"></i>
+                View Full Service Details <i className="fa-solid fa-arrow-right ml-2"></i>
               </a>
             </div>
           </div>
@@ -364,7 +421,7 @@ export default function Home() {
             </div>
             <div className="fade-up">
               <Image
-                src="/images/gallery-2.jpg"
+                src="/images/car-towing.webp"
                 alt="Recovery Dubai 24 technician attending a vehicle"
                 width={2000}
                 height={1333}
