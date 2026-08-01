@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
-import { QuoteForm } from "@/components/QuoteForm";
 import { ReviewsSlider } from "@/components/ReviewsSlider";
 
 export const metadata: Metadata = {
@@ -212,7 +211,17 @@ export default function Home() {
                 </div>
               </div>
             </div>
-            <QuoteForm variant="hero" />
+            <div className="fade-up hidden lg:block">
+              <Image
+                src="/images/hero.webp"
+                alt="Recovery Dubai 24 tow truck on Dubai road"
+                width={900}
+                height={700}
+                priority
+                className="w-full rounded-3xl object-cover shadow-2xl"
+                style={{ maxHeight: "520px" }}
+              />
+            </div>
           </div>
         </section>
 
