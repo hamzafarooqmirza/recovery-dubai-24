@@ -173,7 +173,7 @@ export default function AreasPage() {
             </div>
             <div className="fade-up">
               <Image
-                src="/images/gallery-3.jpg"
+                src="/images/roadside-assistance.webp"
                 alt="Recovery Dubai 24 vehicle attending an incident"
                 width={2000}
                 height={1333}
