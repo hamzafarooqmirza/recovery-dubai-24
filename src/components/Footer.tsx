@@ -35,12 +35,6 @@ export function Footer() {
                 <a href="tel:+971555794974" className="transition hover:text-white">+971 55 579 4974</a>
               </div>
               <div className="contact-info-item">
-                <i className="fa-solid fa-envelope mt-0.5 shrink-0 text-red"></i>
-                <a href="mailto:contact@recoverydubai24.ae" className="break-all text-sm transition hover:text-white">
-                  contact@recoverydubai24.ae
-                </a>
-              </div>
-              <div className="contact-info-item">
                 <i className="fa-solid fa-location-dot mt-0.5 shrink-0 text-red"></i>
                 <span>Dubai, UAE — 24/7 Coverage</span>
               </div>

@@ -28,15 +28,6 @@ const contactMethods = [
     cta: "Message Us",
     external: true,
   },
-  {
-    icon: "fa-solid fa-envelope",
-    title: "Email",
-    detail: "contact@recoverydubai24.ae",
-    desc: "For non-urgent enquiries, quotes or general questions about our services in Dubai.",
-    href: "mailto:contact@recoverydubai24.ae",
-    cta: "Send Email",
-    external: false,
-  },
 ];
 
 const faqs = [
@@ -54,7 +45,7 @@ const faqs = [
   },
   {
     q: "Do you have a physical office I can visit?",
-    a: "We are a mobile recovery service operating across Dubai. All enquiries are handled by phone, WhatsApp or email — there is no walk-in office.",
+    a: "We are a mobile recovery service operating across Dubai. All enquiries are handled by phone or WhatsApp — there is no walk-in office.",
   },
 ];
 
@@ -163,17 +154,6 @@ export default function ContactPage() {
                         className="font-semibold transition hover:text-red"
                       >
                         +971 55 579 4974
-                      </a>
-                    </div>
-                  </li>
-                  <li className="flex items-start gap-4">
-                    <div className="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-xl bg-white/10">
-                      <i className="fa-solid fa-envelope text-red"></i>
-                    </div>
-                    <div>
-                      <p className="mb-1 text-sm text-white/60">Email</p>
-                      <a href="mailto:contact@recoverydubai24.ae" className="font-semibold break-all transition hover:text-red">
-                        contact@recoverydubai24.ae
                       </a>
                     </div>
                   </li>
