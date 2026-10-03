@@ -14,7 +14,7 @@ export function Footer() {
               24 hours a day, every day of the year.
             </p>
             <div className="flex gap-3">
-              <a href="https://wa.me/971555794974" target="_blank" rel="noopener noreferrer" className="social-icon">
+              <a href="https://wa.me/971526136643" target="_blank" rel="noopener noreferrer" className="social-icon">
                 <i className="fab fa-whatsapp"></i>
               </a>
               <a href="#" className="social-icon">
@@ -32,7 +32,7 @@ export function Footer() {
             <div className="space-y-1">
               <div className="contact-info-item">
                 <i className="fa-solid fa-phone mt-0.5 shrink-0 text-red"></i>
-                <a href="tel:+971555794974" className="transition hover:text-white">+971 55 579 4974</a>
+                <a href="tel:+971526136643" className="transition hover:text-white">0526136643</a>
               </div>
               <div className="contact-info-item">
                 <i className="fa-solid fa-location-dot mt-0.5 shrink-0 text-red"></i>

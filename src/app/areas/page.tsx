@@ -6,7 +6,7 @@ import { Footer } from "@/components/Footer";
 export const metadata: Metadata = {
   title: "Areas Covered",
   description:
-    "Recovery Dubai 24 covers Sheikh Zayed Road, Downtown Dubai, Dubai Marina, Business Bay, Deira, the airport and beyond. Call +971 55 579 4974 for local roadside recovery.",
+    "Recovery Dubai 24 covers Sheikh Zayed Road, Downtown Dubai, Dubai Marina, Business Bay, Deira, the airport and beyond. Call 0526136643 for local roadside recovery.",
 };
 
 const areas = [
@@ -93,11 +93,11 @@ export default function AreasPage() {
               We provide roadside recovery, towing and breakdown support across Dubai — from Sheikh Zayed Road to desert tracks and everywhere in between.
             </p>
             <div className="flex flex-col justify-center gap-3 sm:flex-row sm:gap-4">
-              <a href="tel:+971555794974" className="btn-glow rounded-full bg-red px-5 py-3.5 text-center text-sm font-bold text-white transition sm:px-7 sm:py-4 sm:text-base">
-                <i className="fa-solid fa-phone mr-2"></i>Call +971 55 579 4974
+              <a href="tel:+971526136643" className="btn-glow rounded-full bg-red px-5 py-3.5 text-center text-sm font-bold text-white transition sm:px-7 sm:py-4 sm:text-base">
+                <i className="fa-solid fa-phone mr-2"></i>Call 0526136643
               </a>
               <a
-                href="https://wa.me/971555794974"
+                href="https://wa.me/971526136643"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="rounded-full bg-whatsapp px-5 py-3.5 text-center text-sm font-bold text-white transition hover:bg-green-600 sm:px-7 sm:py-4 sm:text-base"
@@ -158,11 +158,11 @@ export default function AreasPage() {
                 ))}
               </ul>
               <div className="mt-8 flex flex-col gap-4 sm:flex-row">
-                <a href="tel:+971555794974" className="btn-glow rounded-full bg-red px-7 py-4 text-center font-bold text-white transition">
+                <a href="tel:+971526136643" className="btn-glow rounded-full bg-red px-7 py-4 text-center font-bold text-white transition">
                   <i className="fa-solid fa-phone mr-2"></i>Call Now
                 </a>
                 <a
-                  href="https://wa.me/971555794974"
+                  href="https://wa.me/971526136643"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="rounded-full bg-whatsapp px-7 py-4 text-center font-bold text-white transition hover:bg-green-600"
@@ -234,11 +234,11 @@ export default function AreasPage() {
               Give us a call or send a WhatsApp with your Dubai location and we will confirm straight away.
             </p>
             <div className="flex flex-col justify-center gap-4 sm:flex-row">
-              <a href="tel:+971555794974" className="rounded-full bg-navy px-8 py-4 font-bold text-white transition hover:bg-navy-light">
+              <a href="tel:+971526136643" className="rounded-full bg-navy px-8 py-4 font-bold text-white transition hover:bg-navy-light">
                 <i className="fa-solid fa-phone mr-2"></i>Call Now
               </a>
               <a
-                href="https://wa.me/971555794974"
+                href="https://wa.me/971526136643"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="rounded-full bg-whatsapp px-8 py-4 font-bold text-white transition hover:bg-green-600"

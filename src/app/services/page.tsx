@@ -245,11 +245,11 @@ export default function ServicesPage() {
               Practical, professional support for breakdowns, accidents and roadside emergencies across Dubai and the UAE.
             </p>
             <div className="flex flex-col justify-center gap-3 sm:flex-row sm:gap-4">
-              <a href="tel:+971555794974" className="btn-glow rounded-full bg-red px-5 py-3.5 text-center text-sm font-bold text-white transition sm:px-7 sm:py-4 sm:text-base">
-                <i className="fa-solid fa-phone mr-2"></i>Call +971 55 579 4974
+              <a href="tel:+971526136643" className="btn-glow rounded-full bg-red px-5 py-3.5 text-center text-sm font-bold text-white transition sm:px-7 sm:py-4 sm:text-base">
+                <i className="fa-solid fa-phone mr-2"></i>Call 0526136643
               </a>
               <a
-                href="https://wa.me/971555794974"
+                href="https://wa.me/971526136643"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="rounded-full bg-whatsapp px-5 py-3.5 text-center text-sm font-bold text-white transition hover:bg-green-600 sm:px-7 sm:py-4 sm:text-base"
@@ -288,13 +288,13 @@ export default function ServicesPage() {
                     </ul>
                     <div className="mt-auto flex gap-3">
                       <a
-                        href="tel:+971555794974"
+                        href="tel:+971526136643"
                         className="flex-1 rounded-full bg-navy px-4 py-2.5 text-center text-sm font-bold text-white transition hover:bg-navy-light"
                       >
                         <i className="fa-solid fa-phone mr-1.5"></i>Call Now
                       </a>
                       <a
-                        href="https://wa.me/971555794974"
+                        href="https://wa.me/971526136643"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="flex-1 rounded-full bg-whatsapp px-4 py-2.5 text-center text-sm font-bold text-white transition hover:bg-green-600"
@@ -357,11 +357,11 @@ export default function ServicesPage() {
             <h2 className="mb-5 text-3xl font-extrabold lg:text-5xl">Need a Service Not Listed?</h2>
             <p className="mb-8 text-lg text-white/90">Get in touch and we will let you know how we can help with your specific situation in Dubai.</p>
             <div className="flex flex-col justify-center gap-4 sm:flex-row">
-              <a href="tel:+971555794974" className="rounded-full bg-navy px-8 py-4 font-bold text-white transition hover:bg-navy-light">
+              <a href="tel:+971526136643" className="rounded-full bg-navy px-8 py-4 font-bold text-white transition hover:bg-navy-light">
                 <i className="fa-solid fa-phone mr-2"></i>Call Now
               </a>
               <a
-                href="https://wa.me/971555794974"
+                href="https://wa.me/971526136643"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="rounded-full bg-whatsapp px-8 py-4 font-bold text-white transition hover:bg-green-600"

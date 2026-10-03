@@ -6,25 +6,25 @@ import { QuoteForm } from "@/components/QuoteForm";
 export const metadata: Metadata = {
   title: "Contact Us",
   description:
-    "Contact Recovery Dubai 24 by phone or WhatsApp for roadside help, towing, breakdown recovery and more across Dubai. Call +971 55 579 4974.",
+    "Contact Recovery Dubai 24 by phone or WhatsApp for roadside help, towing, breakdown recovery and more across Dubai. Call 0526136643.",
 };
 
 const contactMethods = [
   {
     icon: "fa-solid fa-phone",
     title: "Call Us",
-    detail: "+971 55 579 4974",
+    detail: "0526136643",
     desc: "Speak directly to our Dubai team. Best for urgent roadside situations.",
-    href: "tel:+971555794974",
+    href: "tel:+971526136643",
     cta: "Call Now",
     external: false,
   },
   {
     icon: "fa-brands fa-whatsapp",
     title: "WhatsApp",
-    detail: "+971 55 579 4974",
+    detail: "0526136643",
     desc: "Send your location, vehicle details and a brief description and we will respond as quickly as possible.",
-    href: "https://wa.me/971555794974",
+    href: "https://wa.me/971526136643",
     cta: "Message Us",
     external: true,
   },
@@ -68,11 +68,11 @@ export default function ContactPage() {
               Need roadside help in Dubai or want to ask a question? Call or WhatsApp us and a member of our team will be in touch.
             </p>
             <div className="flex flex-col justify-center gap-3 sm:flex-row sm:gap-4">
-              <a href="tel:+971555794974" className="btn-glow rounded-full bg-red px-5 py-3.5 text-center text-sm font-bold text-white transition sm:px-7 sm:py-4 sm:text-base">
-                <i className="fa-solid fa-phone mr-2"></i>Call +971 55 579 4974
+              <a href="tel:+971526136643" className="btn-glow rounded-full bg-red px-5 py-3.5 text-center text-sm font-bold text-white transition sm:px-7 sm:py-4 sm:text-base">
+                <i className="fa-solid fa-phone mr-2"></i>Call 0526136643
               </a>
               <a
-                href="https://wa.me/971555794974"
+                href="https://wa.me/971526136643"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="rounded-full bg-whatsapp px-5 py-3.5 text-center text-sm font-bold text-white transition hover:bg-green-600 sm:px-7 sm:py-4 sm:text-base"
@@ -138,7 +138,7 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <p className="mb-1 text-sm text-white/60">Phone</p>
-                      <a href="tel:+971555794974" className="font-semibold transition hover:text-red">+971 55 579 4974</a>
+                      <a href="tel:+971526136643" className="font-semibold transition hover:text-red">0526136643</a>
                     </div>
                   </li>
                   <li className="flex items-start gap-4">
@@ -148,12 +148,12 @@ export default function ContactPage() {
                     <div>
                       <p className="mb-1 text-sm text-white/60">WhatsApp</p>
                       <a
-                        href="https://wa.me/971555794974"
+                        href="https://wa.me/971526136643"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="font-semibold transition hover:text-red"
                       >
-                        +971 55 579 4974
+                        0526136643
                       </a>
                     </div>
                   </li>
@@ -224,11 +224,11 @@ export default function ContactPage() {
               Call or WhatsApp us now and our Dubai team will respond as quickly as possible.
             </p>
             <div className="flex flex-col justify-center gap-4 sm:flex-row">
-              <a href="tel:+971555794974" className="rounded-full bg-navy px-8 py-4 font-bold text-white transition hover:bg-navy-light">
+              <a href="tel:+971526136643" className="rounded-full bg-navy px-8 py-4 font-bold text-white transition hover:bg-navy-light">
                 <i className="fa-solid fa-phone mr-2"></i>Call Now
               </a>
               <a
-                href="https://wa.me/971555794974"
+                href="https://wa.me/971526136643"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="rounded-full bg-whatsapp px-8 py-4 font-bold text-white transition hover:bg-green-600"

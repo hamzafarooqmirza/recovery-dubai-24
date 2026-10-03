@@ -2,7 +2,7 @@
 
 import { useRef, useState } from "react";
 
-const WHATSAPP_NUMBER = "971555794974";
+const WHATSAPP_NUMBER = "971526136643";
 
 type QuoteFormProps = {
   variant?: "hero" | "light";
@@ -112,8 +112,8 @@ export function QuoteForm({ variant = "light" }: QuoteFormProps) {
       {isHero && (
         <p className="mt-4 text-center text-xs text-white/60">
           Or call us directly:{" "}
-          <a href="tel:+971555794974" className="font-bold text-red transition hover:text-white">
-            +971 55 579 4974
+          <a href="tel:+971526136643" className="font-bold text-red transition hover:text-white">
+            0526136643
           </a>
         </p>
       )}

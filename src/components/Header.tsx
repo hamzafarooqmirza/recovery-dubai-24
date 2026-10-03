@@ -51,13 +51,13 @@ export function Header({ activePath = "/" }: { activePath?: string }) {
 
           <div className="hidden items-center gap-3 lg:flex">
             <a
-              href="tel:+971555794974"
+              href="tel:+971526136643"
               className="animated-contact rounded-full bg-red px-5 py-3 text-sm font-bold text-white transition hover:bg-red-dark"
             >
               <i className="fa-solid fa-phone mr-2"></i>Call Now
             </a>
             <a
-              href="https://wa.me/971555794974"
+              href="https://wa.me/971526136643"
               target="_blank"
               rel="noopener noreferrer"
               className="rounded-full bg-whatsapp px-5 py-3 text-sm font-bold text-white transition hover:bg-green-600"
@@ -94,14 +94,14 @@ export function Header({ activePath = "/" }: { activePath?: string }) {
                 </a>
               ))}
               <a
-                href="tel:+971555794974"
+                href="tel:+971526136643"
                 className="mt-2 rounded-xl bg-red px-5 py-3 text-center font-bold text-white"
                 onClick={() => setIsMenuOpen(false)}
               >
                 <i className="fa-solid fa-phone mr-2"></i>Call Now
               </a>
               <a
-                href="https://wa.me/971555794974"
+                href="https://wa.me/971526136643"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="rounded-xl bg-whatsapp px-5 py-3 text-center font-bold text-white"

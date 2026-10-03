@@ -178,13 +178,13 @@ export default function Home() {
               </p>
               <div className="mb-7 flex flex-col gap-3 sm:mb-10 sm:flex-row sm:gap-4">
                 <a
-                  href="tel:+971555794974"
+                  href="tel:+971526136643"
                   className="btn-glow flex min-h-[52px] w-full items-center justify-center rounded-full bg-red px-6 py-4 text-center text-sm font-bold text-white transition sm:w-auto sm:px-7 sm:text-base"
                 >
-                  <i className="fa-solid fa-phone mr-2"></i>Call +971 55 579 4974
+                  <i className="fa-solid fa-phone mr-2"></i>Call 0526136643
                 </a>
                 <a
-                  href="https://wa.me/971555794974"
+                  href="https://wa.me/971526136643"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex min-h-[52px] w-full items-center justify-center rounded-full bg-whatsapp px-6 py-4 text-center text-sm font-bold text-white transition hover:bg-green-600 sm:w-auto sm:px-7 sm:text-base"
@@ -301,7 +301,7 @@ export default function Home() {
                 </div>
               </div>
               <div className="flex flex-col gap-3 sm:flex-row">
-                <a href="tel:+971555794974" className="rounded-full bg-navy px-7 py-4 text-center font-bold text-white transition hover:bg-navy-light">
+                <a href="tel:+971526136643" className="rounded-full bg-navy px-7 py-4 text-center font-bold text-white transition hover:bg-navy-light">
                   <i className="fa-solid fa-phone mr-2"></i>Call Us Now
                 </a>
                 <a href="/about" className="rounded-full border-2 border-navy px-7 py-4 text-center font-bold text-navy transition hover:bg-navy hover:text-white">
@@ -338,13 +338,13 @@ export default function Home() {
                     <p className="mb-5 flex-1 text-slate-400">{service.desc}</p>
                     <div className="mt-auto flex gap-3">
                       <a
-                        href="tel:+971555794974"
+                        href="tel:+971526136643"
                         className="flex-1 rounded-full bg-red px-4 py-2.5 text-center text-sm font-bold text-white transition hover:bg-red-dark"
                       >
                         <i className="fa-solid fa-phone mr-1.5"></i>Call Now
                       </a>
                       <a
-                        href="https://wa.me/971555794974"
+                        href="https://wa.me/971526136643"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="flex-1 rounded-full bg-whatsapp px-4 py-2.5 text-center text-sm font-bold text-white transition hover:bg-green-600"
@@ -464,11 +464,11 @@ export default function Home() {
               Call Recovery Dubai 24 or message us on WhatsApp for immediate roadside assistance across Dubai.
             </p>
             <div className="flex flex-col justify-center gap-4 sm:flex-row">
-              <a href="tel:+971555794974" className="btn-glow rounded-full bg-red px-8 py-4 font-bold text-white transition">
-                <i className="fa-solid fa-phone mr-2"></i>Call +971 55 579 4974
+              <a href="tel:+971526136643" className="btn-glow rounded-full bg-red px-8 py-4 font-bold text-white transition">
+                <i className="fa-solid fa-phone mr-2"></i>Call 0526136643
               </a>
               <a
-                href="https://wa.me/971555794974"
+                href="https://wa.me/971526136643"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="rounded-full bg-whatsapp px-8 py-4 font-bold text-white transition hover:bg-green-600"
